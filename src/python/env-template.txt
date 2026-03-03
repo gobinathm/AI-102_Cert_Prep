@@ -1,0 +1,48 @@
+# AI-102 Environment Variables Template
+# Copy this file to .env and fill in your values
+# DO NOT commit .env to source control!
+
+# ── Domain 1: Plan & Manage ──────────────────────────────────
+LANGUAGE_ENDPOINT=https://your-language.cognitiveservices.azure.com
+CONTENT_SAFETY_ENDPOINT=https://your-contentsafety.cognitiveservices.azure.com
+
+# ── Domain 2: Generative AI ──────────────────────────────────
+AZURE_OPENAI_ENDPOINT=https://your-openai.openai.azure.com
+AZURE_OPENAI_DEPLOYMENT=gpt-4o
+AZURE_OPENAI_API_VERSION=2024-10-21
+
+# ── Domain 2: RAG Search ─────────────────────────────────────
+AZURE_SEARCH_ENDPOINT=https://your-search.search.windows.net
+AZURE_SEARCH_INDEX=your-index-name
+AZURE_SEARCH_ADMIN_KEY=your-admin-key   # Only if not using Managed Identity
+
+# ── Domain 3: Agentic Solutions ──────────────────────────────
+PROJECT_CONNECTION_STRING=your-foundry-project-connection-string
+
+# ── Domain 4: Computer Vision ────────────────────────────────
+VISION_ENDPOINT=https://your-vision.cognitiveservices.azure.com
+CUSTOM_VISION_ENDPOINT=https://your-customvision.cognitiveservices.azure.com
+CUSTOM_VISION_PREDICTION_KEY=your-prediction-key
+CUSTOM_VISION_PROJECT_ID=your-project-guid
+CUSTOM_VISION_PUBLISH_NAME=your-iteration-name
+
+# ── Domain 5: NLP ────────────────────────────────────────────
+SPEECH_KEY=your-speech-subscription-key
+SPEECH_REGION=eastus
+TRANSLATOR_KEY=your-translator-key
+TRANSLATOR_REGION=eastus
+CLU_ENDPOINT=https://your-clu.cognitiveservices.azure.com
+CLU_KEY=your-clu-key
+CLU_PROJECT_NAME=your-project-name
+CLU_DEPLOYMENT_NAME=production
+
+# ── Domain 6: Knowledge Mining ───────────────────────────────
+DOC_INTELLIGENCE_ENDPOINT=https://your-docint.cognitiveservices.azure.com
+TRAINING_BLOB_URL=https://yourstorage.blob.core.windows.net/training-data?SAS_TOKEN
+
+# ── Authentication ───────────────────────────────────────────
+# When using Managed Identity or az login, the above keys are not needed.
+# DefaultAzureCredential handles authentication automatically.
+# Set AZURE_SUBSCRIPTION_ID for resource management operations.
+AZURE_SUBSCRIPTION_ID=your-subscription-id
+AZURE_RESOURCE_GROUP=your-resource-group
